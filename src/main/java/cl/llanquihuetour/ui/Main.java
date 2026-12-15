@@ -1,12 +1,13 @@
 package cl.llanquihuetour.ui;
 
-import cl.llanquihuetour.data.GestorRegistro;
-import cl.llanquihuetour.model.Guia;
-import cl.llanquihuetour.model.Vehiculo;
 
+import javax.swing.*;
 
 public class Main {
     public static void main(String[] args) {
-
+        SwingUtilities.invokeLater(() -> {
+            VentanaPrincipal ventana = new VentanaPrincipal();
+            ventana.setVisible(true);
+        });
     }
 }
