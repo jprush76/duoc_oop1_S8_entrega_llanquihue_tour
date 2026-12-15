@@ -29,13 +29,8 @@ public class GestorEntidades {
 
             if (item instanceof Guia) {
                 cantGuias++;
-                Guia g = (Guia) item;
-                sb.append("   -> Asignado a tours de: ").append(g.getEspecialidad()).append("\n");
             } else if (item instanceof Vehiculo) {
                 cantVehiculos++;
-                Vehiculo v = (Vehiculo) item;
-                String tipo = (v.getCapacidad() >= 12) ? "Minibus grupal" : "Transporte privado";
-                sb.append("   -> Categoría: ").append(tipo).append("\n");
             } else if (item instanceof ColaboradorExterno) {
                 cantColaboradores++;
             }
